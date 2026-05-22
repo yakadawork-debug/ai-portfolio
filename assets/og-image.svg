@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="'Segoe UI',system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#16213a"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset=".5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="320" fill="#6366f1" opacity="0.12"/>
+  <circle cx="160" cy="560" r="260" fill="#22d3ee" opacity="0.08"/>
+  <text x="80" y="150" fill="#22d3ee" font-size="26" font-weight="600" letter-spacing="2">AI CHAT / LLM DEVELOPMENT</text>
+  <text x="78" y="270" fill="#ffffff" font-size="74" font-weight="800">「使えるAI」を、</text>
+  <text x="78" y="360" fill="url(#g)" font-size="74" font-weight="800">企画から実装まで。</text>
+  <text x="80" y="440" fill="#9aa8c4" font-size="30">社内チャットボット・RAG文書検索・サポート自動化の受託開発</text>
+  <g font-size="24" fill="#cdd6ea">
+    <rect x="80" y="500" width="150" height="52" rx="12" fill="#121b30" stroke="#22304d"/>
+    <text x="155" y="534" text-anchor="middle">OpenAI</text>
+    <rect x="246" y="500" width="150" height="52" rx="12" fill="#121b30" stroke="#22304d"/>
+    <text x="321" y="534" text-anchor="middle">Claude</text>
+    <rect x="412" y="500" width="190" height="52" rx="12" fill="#121b30" stroke="#22304d"/>
+    <text x="507" y="534" text-anchor="middle">LangChain</text>
+    <rect x="618" y="500" width="110" height="52" rx="12" fill="#121b30" stroke="#22304d"/>
+    <text x="673" y="534" text-anchor="middle">RAG</text>
+  </g>
+  <text x="1120" y="590" text-anchor="end" fill="#6b7a99" font-size="22" font-weight="700">AI.Studio</text>
+</svg>

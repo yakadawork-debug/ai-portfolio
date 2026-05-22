@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="560" rx="20" fill="#0e1626"/>
+  <rect width="720" height="52" rx="20" fill="#16213a"/>
+  <circle cx="28" cy="26" r="6" fill="#ef4444"/>
+  <circle cx="50" cy="26" r="6" fill="#f59e0b"/>
+  <circle cx="72" cy="26" r="6" fill="#22c55e"/>
+  <rect x="280" y="14" width="160" height="24" rx="12" fill="#0e1626"/>
+  <text x="360" y="31" fill="#6b7a99" font-size="12" text-anchor="middle">AI Demo</text>
+
+  <!-- assistant 1 -->
+  <circle cx="42" cy="100" r="16" fill="url(#g)"/>
+  <text x="42" y="105" fill="#fff" font-size="11" text-anchor="middle">AI</text>
+  <rect x="70" y="84" width="430" height="44" rx="14" fill="#16213a"/>
+  <text x="90" y="111" fill="#dbe4f3" font-size="13">こんにちは！どんなお手伝いをしましょうか？</text>
+
+  <!-- user -->
+  <rect x="300" y="150" width="378" height="44" rx="14" fill="url(#g)"/>
+  <text x="320" y="177" fill="#fff" font-size="13">議事録を要約してタスクを抽出して</text>
+
+  <!-- assistant 2 -->
+  <circle cx="42" cy="240" r="16" fill="url(#g)"/>
+  <text x="42" y="245" fill="#fff" font-size="11" text-anchor="middle">AI</text>
+  <rect x="70" y="216" width="500" height="190" rx="14" fill="#16213a"/>
+  <text x="90" y="246" fill="#dbe4f3" font-size="13" font-weight="700">要約</text>
+  <text x="90" y="270" fill="#aebbd4" font-size="12.5">・新機能のリリースを6月に決定</text>
+  <text x="90" y="292" fill="#aebbd4" font-size="12.5">・QA体制を1名増員</text>
+  <text x="90" y="322" fill="#dbe4f3" font-size="13" font-weight="700">抽出タスク</text>
+  <rect x="90" y="334" width="460" height="26" rx="8" fill="#1f2a44"/>
+  <text x="104" y="351" fill="#c7d2e6" font-size="12">☑ 田中: リリース計画を作成（〜5/30）</text>
+  <rect x="90" y="366" width="460" height="26" rx="8" fill="#1f2a44"/>
+  <text x="104" y="383" fill="#c7d2e6" font-size="12">☑ 佐藤: QA採用の要件定義（〜6/5）</text>
+
+  <!-- typing -->
+  <rect x="70" y="430" width="120" height="40" rx="14" fill="#16213a"/>
+  <circle cx="100" cy="450" r="4" fill="#6b7a99"/>
+  <circle cx="116" cy="450" r="4" fill="#8a98b4"/>
+  <circle cx="132" cy="450" r="4" fill="#aebbd4"/>
+
+  <!-- input -->
+  <rect x="40" y="496" width="640" height="40" rx="14" fill="#16213a" stroke="#26334e"/>
+  <text x="60" y="521" fill="#5c6b88" font-size="13">メッセージを入力…</text>
+  <circle cx="656" cy="516" r="15" fill="url(#g)"/>
+  <text x="656" y="521" fill="#fff" font-size="13" text-anchor="middle">↑</text>
+</svg>

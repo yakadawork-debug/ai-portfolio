@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" font-family="'Segoe UI', system-ui, sans-serif">
+  <rect width="1280" height="800" rx="18" fill="#f6f7fb"/>
+  <rect width="1280" height="56" fill="#ffffff"/>
+  <line x1="0" y1="56" x2="1280" y2="56" stroke="#e6e9f0"/>
+  <circle cx="34" cy="28" r="7" fill="#ef4444"/>
+  <circle cx="60" cy="28" r="7" fill="#f59e0b"/>
+  <circle cx="86" cy="28" r="7" fill="#22c55e"/>
+  <text x="640" y="33" fill="#94a3b8" font-size="14" text-anchor="middle">support-ai.example.com / dashboard</text>
+
+  <text x="48" y="110" fill="#0f172a" font-size="24" font-weight="800">カスタマーサポート自動化ダッシュボード</text>
+
+  <!-- KPI cards -->
+  <rect x="48" y="140" width="280" height="130" rx="16" fill="#ffffff" stroke="#eaecf3"/>
+  <text x="72" y="178" fill="#64748b" font-size="13">本日の問い合わせ</text>
+  <text x="72" y="222" fill="#0f172a" font-size="38" font-weight="800">1,284</text>
+  <text x="72" y="250" fill="#16a34a" font-size="13">▲ 12% 前日比</text>
+
+  <rect x="350" y="140" width="280" height="130" rx="16" fill="#ffffff" stroke="#eaecf3"/>
+  <text x="374" y="178" fill="#64748b" font-size="13">AI自動解決率</text>
+  <text x="374" y="222" fill="#6366f1" font-size="38" font-weight="800">73%</text>
+  <text x="374" y="250" fill="#16a34a" font-size="13">▲ 8pt 改善</text>
+
+  <rect x="652" y="140" width="280" height="130" rx="16" fill="#ffffff" stroke="#eaecf3"/>
+  <text x="676" y="178" fill="#64748b" font-size="13">平均初回応答</text>
+  <text x="676" y="222" fill="#0f172a" font-size="38" font-weight="800">8秒</text>
+  <text x="676" y="250" fill="#16a34a" font-size="13">▼ 92% 短縮</text>
+
+  <rect x="954" y="140" width="278" height="130" rx="16" fill="#ffffff" stroke="#eaecf3"/>
+  <text x="978" y="178" fill="#64748b" font-size="13">CSAT (満足度)</text>
+  <text x="978" y="222" fill="#0f172a" font-size="38" font-weight="800">4.6<tspan font-size="18" fill="#94a3b8">/5</tspan></text>
+  <text x="978" y="250" fill="#16a34a" font-size="13">▲ 0.4 改善</text>
+
+  <!-- chart -->
+  <rect x="48" y="296" width="600" height="320" rx="16" fill="#ffffff" stroke="#eaecf3"/>
+  <text x="72" y="332" fill="#0f172a" font-size="15" font-weight="700">問い合わせ件数と自動解決の推移</text>
+  <polyline points="80,560 160,540 240,500 320,520 400,470 480,440 560,400 620,380" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+  <polyline points="80,580 160,545 240,520 320,505 400,470 480,455 560,430 620,415" fill="none" stroke="#6366f1" stroke-width="3"/>
+  <circle cx="620" cy="380" r="4" fill="#cbd5e1"/>
+  <circle cx="620" cy="415" r="4" fill="#6366f1"/>
+  <rect x="80" y="585" width="540" height="1" fill="#e2e8f0"/>
+  <text x="80" y="604" fill="#94a3b8" font-size="11">月</text>
+  <text x="320" y="604" fill="#94a3b8" font-size="11">水</text>
+  <text x="600" y="604" fill="#94a3b8" font-size="11">金</text>
+  <rect x="430" y="318" width="14" height="14" rx="3" fill="#6366f1"/>
+  <text x="450" y="330" fill="#475569" font-size="12">AI解決</text>
+  <rect x="520" y="318" width="14" height="14" rx="3" fill="#cbd5e1"/>
+  <text x="540" y="330" fill="#475569" font-size="12">総数</text>
+
+  <!-- live queue -->
+  <rect x="672" y="296" width="560" height="320" rx="16" fill="#ffffff" stroke="#eaecf3"/>
+  <text x="696" y="332" fill="#0f172a" font-size="15" font-weight="700">対応中の会話</text>
+  <g font-size="13">
+    <rect x="696" y="352" width="512" height="56" rx="10" fill="#f8fafc"/>
+    <circle cx="724" cy="380" r="5" fill="#22c55e"/>
+    <text x="744" y="377" fill="#1e293b">返品ポリシーの確認</text>
+    <text x="744" y="396" fill="#94a3b8" font-size="11">AIが対応中・人へエスカレ不要</text>
+    <rect x="1120" y="368" width="72" height="24" rx="12" fill="#dcfce7"/>
+    <text x="1156" y="384" fill="#16a34a" font-size="11" text-anchor="middle">自動解決</text>
+
+    <rect x="696" y="416" width="512" height="56" rx="10" fill="#f8fafc"/>
+    <circle cx="724" cy="444" r="5" fill="#f59e0b"/>
+    <text x="744" y="441" fill="#1e293b">配送遅延のクレーム</text>
+    <text x="744" y="460" fill="#94a3b8" font-size="11">担当者へ引き継ぎ・要約済み</text>
+    <rect x="1110" y="432" width="82" height="24" rx="12" fill="#fef3c7"/>
+    <text x="1151" y="448" fill="#b45309" font-size="11" text-anchor="middle">有人対応</text>
+
+    <rect x="696" y="480" width="512" height="56" rx="10" fill="#f8fafc"/>
+    <circle cx="724" cy="508" r="5" fill="#22c55e"/>
+    <text x="744" y="505" fill="#1e293b">パスワード再設定の案内</text>
+    <text x="744" y="524" fill="#94a3b8" font-size="11">AIが対応中</text>
+    <rect x="1120" y="496" width="72" height="24" rx="12" fill="#dcfce7"/>
+    <text x="1156" y="512" fill="#16a34a" font-size="11" text-anchor="middle">自動解決</text>
+
+    <rect x="696" y="544" width="512" height="56" rx="10" fill="#f8fafc"/>
+    <circle cx="724" cy="572" r="5" fill="#22c55e"/>
+    <text x="744" y="569" fill="#1e293b">領収書の再発行依頼</text>
+    <text x="744" y="588" fill="#94a3b8" font-size="11">AIが対応中</text>
+    <rect x="1120" y="560" width="72" height="24" rx="12" fill="#dcfce7"/>
+    <text x="1156" y="576" fill="#16a34a" font-size="11" text-anchor="middle">自動解決</text>
+  </g>
+</svg>

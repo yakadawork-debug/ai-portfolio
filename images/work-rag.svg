@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" font-family="'Segoe UI', system-ui, sans-serif">
+  <rect width="1280" height="800" rx="18" fill="#f8fafc"/>
+  <rect width="1280" height="56" fill="#ffffff"/>
+  <line x1="0" y1="56" x2="1280" y2="56" stroke="#e2e8f0"/>
+  <circle cx="34" cy="28" r="7" fill="#ef4444"/>
+  <circle cx="60" cy="28" r="7" fill="#f59e0b"/>
+  <circle cx="86" cy="28" r="7" fill="#22c55e"/>
+  <rect x="420" y="15" width="440" height="26" rx="13" fill="#eef2f7"/>
+  <text x="640" y="33" fill="#94a3b8" font-size="14" text-anchor="middle">docs-search.example.com</text>
+
+  <text x="48" y="120" fill="#0f172a" font-size="26" font-weight="800">社内ドキュメント横断検索 (RAG)</text>
+  <text x="48" y="150" fill="#64748b" font-size="14">3,200件のマニュアル・議事録・仕様書から、根拠つきで回答します</text>
+
+  <!-- search box -->
+  <rect x="48" y="180" width="1184" height="60" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="80" y="217" fill="#475569" font-size="16">新しい在宅勤務手当の上限額と申請期限は？</text>
+  <rect x="1090" y="194" width="118" height="32" rx="10" fill="#6366f1"/>
+  <text x="1149" y="216" fill="#fff" font-size="14" text-anchor="middle">🔍 検索</text>
+
+  <!-- answer card -->
+  <rect x="48" y="268" width="730" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="48" y="268" width="730" height="46" rx="16" fill="#eef0ff"/>
+  <text x="72" y="297" fill="#4f46e5" font-size="15" font-weight="700">回答</text>
+  <text x="72" y="345" fill="#1e293b" font-size="15">在宅勤務手当は月額 <tspan font-weight="700">上限5,000円</tspan> です。</text>
+  <text x="72" y="375" fill="#334155" font-size="14.5">申請期限は対象月の<tspan font-weight="700">翌月10日</tspan>まで。社内ポータルの</text>
+  <text x="72" y="400" fill="#334155" font-size="14.5">「勤怠・手当」フォームから申請してください。</text>
+  <text x="72" y="436" fill="#334155" font-size="14.5">2026年4月の改定で、対象が週2日以上の在宅勤務者に</text>
+  <text x="72" y="461" fill="#334155" font-size="14.5">拡大されています。</text>
+  <text x="72" y="510" fill="#64748b" font-size="12">参照ドキュメント</text>
+  <rect x="72" y="522" width="300" height="28" rx="8" fill="#f1f5f9"/>
+  <text x="86" y="541" fill="#475569" font-size="12">📄 就業規則改定_2026Q2.pdf</text>
+  <rect x="382" y="522" width="250" height="28" rx="8" fill="#f1f5f9"/>
+  <text x="396" y="541" fill="#475569" font-size="12">📄 手当申請ガイド.docx</text>
+
+  <!-- sources panel -->
+  <rect x="800" y="268" width="432" height="300" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="824" y="300" fill="#0f172a" font-size="15" font-weight="700">関連スコア</text>
+  <text x="824" y="345" fill="#334155" font-size="13">就業規則改定_2026Q2.pdf</text>
+  <rect x="824" y="354" width="384" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="824" y="354" width="360" height="8" rx="4" fill="#6366f1"/>
+  <text x="1190" y="345" fill="#6366f1" font-size="12" text-anchor="end">94%</text>
+  <text x="824" y="395" fill="#334155" font-size="13">手当申請ガイド.docx</text>
+  <rect x="824" y="404" width="384" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="824" y="404" width="300" height="8" rx="4" fill="#8b5cf6"/>
+  <text x="1190" y="395" fill="#8b5cf6" font-size="12" text-anchor="end">78%</text>
+  <text x="824" y="445" fill="#334155" font-size="13">2026春_全社説明会_議事録.md</text>
+  <rect x="824" y="454" width="384" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="824" y="454" width="210" height="8" rx="4" fill="#a78bfa"/>
+  <text x="1190" y="445" fill="#a78bfa" font-size="12" text-anchor="end">55%</text>
+
+  <!-- stat strip -->
+  <rect x="48" y="600" width="1184" height="120" rx="16" fill="#0f172a"/>
+  <text x="180" y="655" fill="#818cf8" font-size="34" font-weight="800" text-anchor="middle">3,200+</text>
+  <text x="180" y="685" fill="#94a3b8" font-size="13" text-anchor="middle">インデックス済み文書</text>
+  <text x="500" y="655" fill="#818cf8" font-size="34" font-weight="800" text-anchor="middle">1.2秒</text>
+  <text x="500" y="685" fill="#94a3b8" font-size="13" text-anchor="middle">平均応答時間</text>
+  <text x="820" y="655" fill="#818cf8" font-size="34" font-weight="800" text-anchor="middle">-70%</text>
+  <text x="820" y="685" fill="#94a3b8" font-size="13" text-anchor="middle">問い合わせ工数</text>
+  <text x="1110" y="655" fill="#818cf8" font-size="34" font-weight="800" text-anchor="middle">92%</text>
+  <text x="1110" y="685" fill="#94a3b8" font-size="13" text-anchor="middle">回答満足度</text>
+</svg>

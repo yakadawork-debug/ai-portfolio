@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" font-family="'Segoe UI', system-ui, sans-serif">
+  <rect width="1280" height="800" rx="18" fill="#0b1220"/>
+  <rect width="1280" height="56" fill="#111a2e"/>
+  <circle cx="34" cy="28" r="7" fill="#ef4444"/>
+  <circle cx="60" cy="28" r="7" fill="#f59e0b"/>
+  <circle cx="86" cy="28" r="7" fill="#22c55e"/>
+  <text x="640" y="33" fill="#7c8aa5" font-size="14" text-anchor="middle">prompt-studio.example.com</text>
+
+  <text x="48" y="108" fill="#e7edf7" font-size="24" font-weight="800">プロンプト評価 &amp; A/Bテストツール</text>
+  <text x="48" y="136" fill="#7c8aa5" font-size="14">複数バージョンのプロンプトを自動評価し、品質スコアを比較</text>
+
+  <!-- prompt A -->
+  <rect x="48" y="168" width="585" height="280" rx="16" fill="#111a2e" stroke="#26334e"/>
+  <rect x="48" y="168" width="585" height="44" rx="16" fill="#16213a"/>
+  <text x="72" y="196" fill="#c7d2e6" font-size="14" font-weight="700">バージョン A</text>
+  <rect x="540" y="178" width="72" height="24" rx="12" fill="#1f2a44"/>
+  <text x="576" y="194" fill="#8b9ec4" font-size="11" text-anchor="middle">本番中</text>
+  <text x="72" y="240" fill="#94a3b8" font-size="13" font-family="monospace">あなたはサポート担当です。</text>
+  <text x="72" y="262" fill="#94a3b8" font-size="13" font-family="monospace">質問に丁寧に答えてください。</text>
+  <line x1="72" y1="300" x2="609" y2="300" stroke="#26334e"/>
+  <text x="72" y="332" fill="#7c8aa5" font-size="12">正確性</text>
+  <text x="220" y="332" fill="#e2e8f0" font-size="16" font-weight="700">81</text>
+  <text x="320" y="332" fill="#7c8aa5" font-size="12">簡潔さ</text>
+  <text x="460" y="332" fill="#e2e8f0" font-size="16" font-weight="700">74</text>
+  <text x="72" y="372" fill="#7c8aa5" font-size="12">トーン</text>
+  <text x="220" y="372" fill="#e2e8f0" font-size="16" font-weight="700">88</text>
+  <text x="320" y="372" fill="#7c8aa5" font-size="12">総合</text>
+  <text x="460" y="372" fill="#a78bfa" font-size="16" font-weight="700">79.0</text>
+  <text x="72" y="416" fill="#7c8aa5" font-size="12">平均トークン</text>
+  <text x="220" y="416" fill="#e2e8f0" font-size="16" font-weight="700">320</text>
+
+  <!-- prompt B -->
+  <rect x="648" y="168" width="585" height="280" rx="16" fill="#101c2e" stroke="#3b4dd1"/>
+  <rect x="648" y="168" width="585" height="44" rx="16" fill="#1a2550"/>
+  <text x="672" y="196" fill="#c7d2e6" font-size="14" font-weight="700">バージョン B</text>
+  <rect x="1130" y="178" width="82" height="24" rx="12" fill="#1e3a2b"/>
+  <text x="1171" y="194" fill="#4ade80" font-size="11" text-anchor="middle">勝者 🏆</text>
+  <text x="672" y="240" fill="#aebbd4" font-size="13" font-family="monospace">あなたは経験豊富なサポート担当です。</text>
+  <text x="672" y="262" fill="#aebbd4" font-size="13" font-family="monospace">①結論→②理由→③次の手順 の順で、</text>
+  <text x="672" y="284" fill="#aebbd4" font-size="13" font-family="monospace">3文以内・敬語で答えてください。</text>
+  <line x1="672" y1="300" x2="1209" y2="300" stroke="#26334e"/>
+  <text x="672" y="332" fill="#7c8aa5" font-size="12">正確性</text>
+  <text x="820" y="332" fill="#e2e8f0" font-size="16" font-weight="700">93</text>
+  <text x="920" y="332" fill="#7c8aa5" font-size="12">簡潔さ</text>
+  <text x="1060" y="332" fill="#e2e8f0" font-size="16" font-weight="700">90</text>
+  <text x="672" y="372" fill="#7c8aa5" font-size="12">トーン</text>
+  <text x="820" y="372" fill="#e2e8f0" font-size="16" font-weight="700">91</text>
+  <text x="920" y="372" fill="#7c8aa5" font-size="12">総合</text>
+  <text x="1060" y="372" fill="#4ade80" font-size="16" font-weight="700">91.3</text>
+  <text x="672" y="416" fill="#7c8aa5" font-size="12">平均トークン</text>
+  <text x="820" y="416" fill="#e2e8f0" font-size="16" font-weight="700">186</text>
+
+  <!-- eval log -->
+  <rect x="48" y="476" width="1185" height="280" rx="16" fill="#0e1626" stroke="#26334e"/>
+  <text x="72" y="512" fill="#e7edf7" font-size="15" font-weight="700">自動評価ログ（50テストケース）</text>
+  <g font-family="monospace" font-size="13">
+    <text x="72" y="548" fill="#4ade80">✓ case 01  返品手続き        A:78  B:94</text>
+    <text x="72" y="576" fill="#4ade80">✓ case 02  配送状況          A:82  B:90</text>
+    <text x="72" y="604" fill="#4ade80">✓ case 03  解約方法          A:71  B:92</text>
+    <text x="72" y="632" fill="#f87171">✗ case 04  複雑な料金計算    A:64  B:73</text>
+    <text x="72" y="660" fill="#4ade80">✓ case 05  パスワード再発行  A:85  B:95</text>
+    <text x="640" y="548" fill="#94a3b8">合格率</text>
+    <text x="800" y="548" fill="#e2e8f0">A: 78%   B: 94%</text>
+    <text x="640" y="576" fill="#94a3b8">回帰検出</text>
+    <text x="800" y="576" fill="#4ade80">なし</text>
+    <text x="640" y="604" fill="#94a3b8">コスト/1k回</text>
+    <text x="800" y="604" fill="#e2e8f0">A: $4.2  B: $2.6</text>
+    <text x="640" y="632" fill="#94a3b8">推奨</text>
+    <text x="800" y="632" fill="#4ade80">B を本番反映</text>
+  </g>
+</svg>
